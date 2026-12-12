@@ -1,0 +1,236 @@
+/* Photo Card BD — অ্যাডমিন (সবুজ #0a6b0a থিম) */
+.pcbd-wrap { max-width: 1100px; font-family: "Hind Siliguri", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+.pcbd-hero { display: flex; align-items: center; gap: 16px; background: linear-gradient(135deg, #0a6b0a, #12892a); color: #fff; border-radius: 16px; padding: 20px 24px; margin: 16px 0 18px; box-shadow: 0 10px 30px -18px rgba(10, 107, 10, .9); }
+.pcbd-hero h1 { color: #fff; margin: 0 0 2px; padding: 0; font-size: 1.6rem; font-weight: 700; }
+.pcbd-hero p { margin: 0; opacity: .92; font-size: 14px; }
+.pcbd-logo { width: 54px; height: 54px; border-radius: 14px; background: rgba(255, 255, 255, .16); display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; }
+.pcbd-logo .dashicons { font-size: 30px; width: 30px; height: 30px; color: #fff; }
+.pcbd-card { background: #fff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 18px 20px; margin-bottom: 18px; box-shadow: 0 4px 16px -12px rgba(0, 0, 0, .25); }
+.pcbd-card h2 { margin: 0 0 12px; font-size: 1.1rem; }
+.pcbd-card-h { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.pcbd-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+@media (max-width: 960px) { .pcbd-grid { grid-template-columns: 1fr; } }
+.pcbd-connect { text-align: left; max-width: 640px; }
+.pcbd-steps { margin: 4px 0 18px 18px; line-height: 1.8; }
+.pcbd-btn.button-primary, .pcbd-wrap .button-primary { background: #0a6b0a; border-color: #0a6b0a; }
+.pcbd-wrap .button-primary:hover, .pcbd-wrap .button-primary:focus { background: #085a08; border-color: #085a08; }
+.pcbd-btn .dashicons { vertical-align: middle; margin-top: -2px; }
+.pcbd-btn.button-hero { border-radius: 10px; }
+.pcbd-pill { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; font-weight: 600; border-radius: 99px; padding: 2px 10px; }
+.pcbd-pill.ok { background: #dcfce7; color: #166534; }
+.pcbd-pill .dashicons { font-size: 15px; width: 15px; height: 15px; }
+.pcbd-kv { width: 100%; border-collapse: collapse; }
+.pcbd-kv th { text-align: left; width: 96px; color: #6b7280; font-weight: 500; vertical-align: top; padding: 7px 0; }
+.pcbd-kv td { padding: 7px 0; }
+.pcbd-muted { color: #6b7280; }
+.pcbd-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; background: #9ca3af; }
+.pcbd-dot.ok { background: #16a34a; } .pcbd-dot.warn { background: #f59e0b; } .pcbd-dot.info { background: #3b82f6; }
+.pcbd-row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 14px; padding-top: 14px; border-top: 1px solid #f1f5f9; }
+.pcbd-row form { margin: 0; }
+.pcbd-row .button, .pcbd-btn.button-hero { display: inline-flex; align-items: center; gap: 4px; }
+.pcbd-row .button .dashicons, .pcbd-row .button .dashicons::before { font-size: 16px; width: 16px; height: 16px; line-height: 16px; margin: 0; }
+.pcbd-danger { color: #b91c1c !important; border-color: #fecaca !important; }
+.pcbd-switch { display: grid; grid-template-columns: 40px 1fr; column-gap: 12px; align-items: start; margin-bottom: 14px; cursor: pointer; }
+.pcbd-switch input { position: absolute; opacity: 0; }
+.pcbd-switch > span { grid-row: span 2; width: 38px; height: 22px; border-radius: 99px; background: #d1d5db; position: relative; transition: .2s; margin-top: 1px; }
+.pcbd-switch > span::after { content: ""; position: absolute; top: 3px; left: 3px; width: 16px; height: 16px; border-radius: 50%; background: #fff; transition: .2s; box-shadow: 0 1px 2px rgba(0, 0, 0, .2); }
+.pcbd-switch input:checked + span { background: #0a6b0a; }
+.pcbd-switch input:checked + span::after { left: 19px; }
+.pcbd-switch input:focus-visible + span { outline: 2px solid #0a6b0a; outline-offset: 2px; }
+.pcbd-switch small { display: block; color: #6b7280; margin-top: 2px; }
+.pcbd-types { margin: 4px 0 16px; display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; }
+.pcbd-table td, .pcbd-table th { vertical-align: middle; }
+.pcbd-foot { color: #9ca3af; font-size: 12px; }
+
+/* অবস্থা (তালিকা, বক্স, প্যানেল) */
+.pcbd-st { font-weight: 600; white-space: nowrap; }
+.pcbd-st.ok { color: #166534; } .pcbd-st.wait { color: #92400e; } .pcbd-st.err { color: #b91c1c; } .pcbd-st.off, .pcbd-st.none { color: #9ca3af; }
+.pcbd-st a { margin-left: 4px; }
+.pcbd-st-msg { display: block; color: #6b7280; font-size: 11px; line-height: 1.35; margin-top: 2px; white-space: normal; }
+.column-pcbd { width: 150px; }
+.pcbd-box .pcbd-check { display: flex; gap: 6px; align-items: flex-start; margin: 4px 0 6px; }
+.pcbd-help { color: #6b7280; font-size: 12px; margin: 6px 0; }
+.pcbd-help.warn { color: #92400e; }
+.pcbd-box-state, .pcbd-panel-state { margin: 8px 0; }
+.pcbd-panel-card { width: 100%; border-radius: 8px; margin: 4px 0 8px; border: 1px solid #e5e7eb; }
+.pcbd-panel-btn { margin: 4px 0 6px; }
+
+/* কাজ চলার চিহ্ন ও বার্তা */
+.pcbd-float { position: fixed; right: 18px; bottom: 18px; z-index: 100000; display: flex; align-items: center; gap: 10px; background: #0a6b0a; color: #fff; padding: 10px 16px; border-radius: 99px; font-size: 13px; box-shadow: 0 10px 28px -10px rgba(0, 0, 0, .45); max-width: 360px; }
+.pcbd-float[hidden] { display: none; }
+.pcbd-spin { width: 14px; height: 14px; border: 2px solid rgba(255, 255, 255, .35); border-top-color: #fff; border-radius: 50%; animation: pcbd-spin .8s linear infinite; flex: 0 0 auto; }
+@keyframes pcbd-spin { to { transform: rotate(360deg); } }
+.pcbd-toast { position: fixed; right: 18px; bottom: 70px; z-index: 100001; background: #fff; border-left: 4px solid #0a6b0a; border-radius: 10px; padding: 12px 34px 12px 14px; box-shadow: 0 12px 32px -12px rgba(0, 0, 0, .4); max-width: 360px; font-size: 13px; transform: translateY(16px); opacity: 0; transition: .3s; }
+.pcbd-toast.on { transform: none; opacity: 1; }
+.pcbd-toast.warn { border-left-color: #f59e0b; } .pcbd-toast.err { border-left-color: #dc2626; }
+.pcbd-toast b { display: block; color: #0a6b0a; margin-bottom: 2px; }
+.pcbd-toast a { display: inline-block; margin-top: 6px; font-weight: 600; color: #0a6b0a; }
+.pcbd-toast button { position: absolute; top: 6px; right: 8px; border: 0; background: none; font-size: 18px; cursor: pointer; color: #9ca3af; }
+
+/* ═══════════ ১.২ — প্লাগইনের নিজের পাতা (প্রিমিয়াম) ═══════════ */
+.pcbd-app { --g: #0a6b0a; --g2: #16a34a; --gl: #ecfdf3; --ink: #0f172a; --mut: #64748b; --line: #e7ece9; max-width: 1180px; color: var(--ink); }
+.pcbd-app h2 { font-size: 1.05rem; font-weight: 700; color: var(--ink); }
+.pcbd-app a { color: var(--g); }
+.pcbd-top { display: flex; align-items: center; gap: 14px; margin: 18px 0 14px; padding: 16px 20px; border-radius: 18px; color: #fff;
+    background: radial-gradient(120% 140% at 100% 0, #1fa046 0, rgba(31,160,70,0) 55%), linear-gradient(120deg, #064e06 0, #0a6b0a 55%, #0f7d1c 100%);
+    box-shadow: 0 18px 40px -26px rgba(6, 78, 6, .9); position: relative; overflow: hidden; }
+.pcbd-top::after { content: ""; position: absolute; right: -60px; top: -60px; width: 220px; height: 220px; border-radius: 50%; background: rgba(255,255,255,.06); }
+.pcbd-top-logo { width: 46px; height: 46px; border-radius: 12px; background: #fff; padding: 5px; box-sizing: border-box; box-shadow: 0 6px 16px -8px rgba(0,0,0,.5); flex: 0 0 auto; }
+.pcbd-top-t h1 { color: #fff; margin: 0; padding: 0; font-size: 1.45rem; font-weight: 800; letter-spacing: .2px; line-height: 1.2; }
+.pcbd-top-t h1 span { color: #facc15; }
+.pcbd-top-t p { margin: 2px 0 0; color: rgba(255,255,255,.85); font-size: 13px; }
+.pcbd-top-r { margin-left: auto; position: relative; z-index: 1; }
+.pcbd-plan { display: inline-flex; align-items: center; gap: 5px; padding: 6px 14px; border-radius: 99px; font-weight: 700; font-size: 13px; background: rgba(255,255,255,.14); color: #fff; border: 1px solid rgba(255,255,255,.25); white-space: nowrap; }
+.pcbd-plan.pro { background: linear-gradient(135deg, #facc15, #f59e0b); color: #422006; border: 0; }
+.pcbd-plan.trial { background: #fff; color: var(--g); border: 0; }
+.pcbd-plan .dashicons { font-size: 16px; width: 16px; height: 16px; }
+.pcbd-nav { display: flex; gap: 6px; flex-wrap: wrap; margin: 0 0 16px; padding: 6px; background: #fff; border: 1px solid var(--line); border-radius: 14px; }
+.pcbd-nav a { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 10px; color: #334155 !important; text-decoration: none; font-weight: 600; font-size: 13px; }
+.pcbd-nav a:hover { background: var(--gl); color: var(--g) !important; }
+.pcbd-nav a.on { background: var(--g); color: #fff !important; box-shadow: 0 6px 14px -8px rgba(10,107,10,.9); }
+.pcbd-nav .dashicons { font-size: 16px; width: 16px; height: 16px; }
+.pcbd-app .pcbd-card { border-color: var(--line); border-radius: 16px; padding: 18px 20px; box-shadow: 0 1px 2px rgba(15,23,42,.04), 0 10px 30px -24px rgba(15,23,42,.35); }
+.pcbd-grid2 { display: grid; grid-template-columns: 1.15fr 1fr; gap: 16px; margin-bottom: 0; }
+@media (max-width: 1000px) { .pcbd-grid2 { grid-template-columns: 1fr; } }
+.pcbd-inline { display: inline; margin: 0; }
+.pcbd-app .button-primary, .pcbd-cta.button-primary { background: var(--g); border-color: var(--g); }
+.pcbd-app .button-primary:hover { background: #075407; border-color: #075407; }
+.pcbd-cta { display: inline-flex !important; align-items: center; gap: 6px; border-radius: 10px !important; font-weight: 600; min-height: 36px; padding: 0 16px !important; }
+.pcbd-cta .dashicons, .pcbd-ghost .dashicons { font-size: 17px; width: 17px; height: 17px; line-height: 17px; }
+.pcbd-ghost { display: inline-flex !important; align-items: center; gap: 5px; border-radius: 10px !important; border-color: var(--line) !important; color: #334155 !important; background: #fff !important; }
+.pcbd-ghost:hover { border-color: var(--g) !important; color: var(--g) !important; }
+.pcbd-full { width: 100%; justify-content: center; }
+.pcbd-small { font-size: 12px; }
+.pcbd-err { color: #b91c1c !important; }
+.pcbd-dot.err { background: #dc2626; }
+
+/* বার্তার দাগ */
+.pcbd-banner { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 16px; border-radius: 14px; margin-bottom: 16px; font-weight: 600; border: 1px solid; }
+.pcbd-banner.trial { background: linear-gradient(90deg, #ecfdf3, #fefce8); border-color: #bbf7d0; color: #14532d; }
+.pcbd-banner.warn { background: #fffbeb; border-color: #fde68a; color: #78350f; }
+.pcbd-banner .button { border-radius: 10px; white-space: nowrap; }
+
+/* শুরু করুন */
+.pcbd-progress { height: 6px; border-radius: 99px; background: #eef2ef; overflow: hidden; margin: 2px 0 14px; }
+.pcbd-progress span { display: block; height: 100%; background: linear-gradient(90deg, var(--g), #4ade80); border-radius: 99px; }
+.pcbd-steps-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+@media (max-width: 1000px) { .pcbd-steps-grid { grid-template-columns: 1fr 1fr; } }
+.pcbd-step { display: flex; gap: 10px; padding: 12px; border: 1px dashed #d6ddd8; border-radius: 12px; }
+.pcbd-step i { flex: 0 0 26px; height: 26px; border-radius: 50%; background: #f1f5f2; color: var(--mut); display: grid; place-items: center; font-style: normal; font-weight: 700; }
+.pcbd-step.done { border-style: solid; border-color: #bbf7d0; background: var(--gl); }
+.pcbd-step.done i { background: var(--g2); color: #fff; }
+.pcbd-step b { display: block; } .pcbd-step small { display: block; color: var(--mut); }
+.pcbd-step a { font-size: 12px; font-weight: 600; }
+
+/* হিসাবের টাইল */
+.pcbd-tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 16px; }
+@media (max-width: 1000px) { .pcbd-tiles { grid-template-columns: 1fr 1fr; } }
+.pcbd-tile { position: relative; background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; overflow: hidden; }
+.pcbd-tile b { display: block; font-size: 1.9rem; line-height: 1.1; font-weight: 800; }
+.pcbd-tile small { color: var(--mut); font-weight: 600; }
+.pcbd-tile .dashicons { position: absolute; right: 14px; top: 14px; width: 40px; height: 40px; font-size: 22px; line-height: 40px; text-align: center; border-radius: 12px; }
+.pcbd-tile.g .dashicons { background: #dcfce7; color: #15803d; } .pcbd-tile.g b { color: #15803d; }
+.pcbd-tile.b .dashicons { background: #e0f2fe; color: #0369a1; } .pcbd-tile.b b { color: #0369a1; }
+.pcbd-tile.f .dashicons { background: #e0e7ff; color: #1d4ed8; } .pcbd-tile.f b { color: #1d4ed8; }
+.pcbd-tile.o .dashicons { background: #fef3c7; color: #b45309; } .pcbd-tile.o b { color: #b45309; }
+
+/* অবস্থা */
+.pcbd-health { margin: 0; }
+.pcbd-health li { display: grid; grid-template-columns: 14px 120px 1fr auto; align-items: center; gap: 8px; padding: 10px 0; border-bottom: 1px solid #f1f5f2; margin: 0; }
+.pcbd-health li:last-child { border-bottom: 0; }
+.pcbd-health li span:not(.pcbd-dot) { color: var(--mut); }
+.pcbd-health .pcbd-dot { margin: 0; }
+.pcbd-try { background: linear-gradient(160deg, #f0fdf4, #fff 60%); }
+.pcbd-try-t { font-weight: 700; font-size: 14px; padding: 10px 12px; background: #fff; border: 1px solid var(--line); border-radius: 10px; }
+
+/* কার্ডের গ্রিড */
+.pcbd-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 14px; }
+.pcbd-cc { border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: #fff; display: flex; flex-direction: column; transition: .15s; }
+.pcbd-cc:hover { transform: translateY(-2px); box-shadow: 0 14px 30px -22px rgba(15,23,42,.5); }
+.pcbd-cc-img { position: relative; aspect-ratio: 4/5; background: #f1f5f2; display: grid; place-items: center; }
+.pcbd-cc-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.pcbd-cc-img a { display: block; width: 100%; height: 100%; }
+.pcbd-cc-img > .dashicons { font-size: 40px; width: 40px; height: 40px; color: #cbd5d0; }
+.pcbd-cc-img em { position: absolute; left: 8px; top: 8px; font-style: normal; font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 99px; background: #fff; box-shadow: 0 2px 8px rgba(0,0,0,.15); }
+.pcbd-cc-img em.ok { color: #15803d; } .pcbd-cc-img em.fb { background: #1877f2; color: #fff; } .pcbd-cc-img em.err { background: #dc2626; color: #fff; } .pcbd-cc-img em.wait { color: #b45309; } .pcbd-cc-img em.off { color: #64748b; }
+.pcbd-cc-b { padding: 10px 12px 12px; display: flex; flex-direction: column; gap: 3px; flex: 1; }
+.pcbd-cc-b b { font-size: 13px; line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.pcbd-cc-b small { color: var(--mut); font-size: 11px; }
+.pcbd-cc-a { display: flex; gap: 10px; margin-top: auto; padding-top: 6px; }
+.pcbd-cc-a a, .pcbd-cc-a button { display: inline-flex; align-items: center; gap: 2px; font-size: 12px; font-weight: 600; text-decoration: none; background: none; border: 0; padding: 0; cursor: pointer; color: var(--g); }
+.pcbd-cc-a .dashicons { font-size: 15px; width: 15px; height: 15px; }
+.pcbd-empty { text-align: center; padding: 26px 10px; color: var(--mut); }
+.pcbd-empty .dashicons { font-size: 42px; width: 42px; height: 42px; color: #cbd5d0; }
+.pcbd-pager { margin-top: 12px; } .pcbd-pager .page-numbers { padding: 4px 9px; border-radius: 8px; text-decoration: none; }
+.pcbd-pager .current { background: var(--g); color: #fff; }
+
+/* স্বাগতম */
+.pcbd-welcome { display: grid; grid-template-columns: 1.3fr 1fr; gap: 26px; align-items: center; background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 30px; box-shadow: 0 24px 50px -40px rgba(15,23,42,.6); }
+@media (max-width: 1000px) { .pcbd-welcome { grid-template-columns: 1fr; } }
+.pcbd-kicker { display: inline-block; font-size: 12px; font-weight: 700; color: var(--g); background: var(--gl); padding: 4px 10px; border-radius: 99px; }
+.pcbd-welcome h2 { font-size: 1.7rem !important; line-height: 1.3; margin: 10px 0 8px; }
+.pcbd-welcome p { font-size: 14px; }
+.pcbd-ticks { margin: 10px 0 16px; padding: 0; list-style: none; }
+.pcbd-ticks li { position: relative; padding-left: 24px; margin: 0 0 7px; }
+.pcbd-ticks li::before { content: "✓"; position: absolute; left: 0; top: 0; width: 17px; height: 17px; border-radius: 50%; background: var(--gl); color: var(--g); font-weight: 800; font-size: 11px; display: grid; place-items: center; }
+.pcbd-flow { display: grid; gap: 10px; }
+.pcbd-flow div { display: grid; grid-template-columns: 38px 1fr; column-gap: 12px; padding: 14px; border-radius: 14px; background: linear-gradient(135deg, #f0fdf4, #fff); border: 1px solid #dcfce7; }
+.pcbd-flow b { grid-row: span 2; width: 38px; height: 38px; border-radius: 12px; background: var(--g); color: #fff; display: grid; place-items: center; font-size: 17px; }
+.pcbd-flow span { font-weight: 700; } .pcbd-flow small { color: var(--mut); }
+
+/* ডিজাইন, সেটিংস, প্যাকেজ, সাহায্য */
+.pcbd-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 12px; }
+.pcbd-chips span { background: #fefce8; border: 1px solid #fde68a; color: #713f12; padding: 4px 10px; border-radius: 99px; font-weight: 600; font-size: 12px; }
+.pcbd-ol { margin: 8px 0 14px 18px; } .pcbd-ol li { margin-bottom: 4px; }
+.pcbd-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; }
+.pcbd-gallery img { width: 100%; aspect-ratio: 4/5; object-fit: cover; border-radius: 10px; display: block; border: 1px solid var(--line); }
+.pcbd-fallback { display: flex; gap: 14px; align-items: flex-start; padding: 14px; border: 1px solid var(--line); border-radius: 12px; margin: 6px 0 14px; background: #fafcfb; }
+.pcbd-fallback-img { flex: 0 0 96px; height: 96px; border-radius: 10px; background: #eef2ef; display: grid; place-items: center; overflow: hidden; }
+.pcbd-fallback-img img { width: 100%; height: 100%; object-fit: cover; }
+.pcbd-fallback-img .dashicons { color: #b6c2bb; font-size: 32px; width: 32px; height: 32px; }
+.pcbd-fallback b { display: block; } .pcbd-fallback small { display: block; color: var(--mut); }
+.pcbd-danger-link { color: #b91c1c !important; }
+.pcbd-current { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.pcbd-current small { display: block; color: var(--mut); font-weight: 600; } .pcbd-current b { font-size: 1.15rem; }
+.pcbd-current em { font-style: normal; font-size: 11px; background: var(--gl); color: var(--g); padding: 2px 8px; border-radius: 99px; vertical-align: middle; }
+.pcbd-plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 4px 0 14px; }
+@media (max-width: 1000px) { .pcbd-plans, .pcbd-current { grid-template-columns: 1fr 1fr; } }
+.pcbd-planc { position: relative; background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 20px; display: flex; flex-direction: column; }
+.pcbd-planc.hot { border: 2px solid var(--g); box-shadow: 0 24px 40px -30px rgba(10,107,10,.9); }
+.pcbd-planc h3 { margin: 0 0 4px; font-size: 1.15rem; }
+.pcbd-planc .pcbd-ticks { flex: 1; }
+.pcbd-badge { position: absolute; top: -11px; right: 16px; background: linear-gradient(135deg, #facc15, #f59e0b); color: #422006; font-weight: 800; font-size: 11px; padding: 3px 10px; border-radius: 99px; }
+.pcbd-price { font-size: 2rem; font-weight: 800; color: var(--g); margin: 6px 0 4px; }
+.pcbd-price small { font-size: 13px; color: var(--mut); font-weight: 600; }
+.pcbd-faq { border-bottom: 1px solid #f1f5f2; padding: 10px 0; }
+.pcbd-faq summary { cursor: pointer; font-weight: 700; }
+.pcbd-faq p { color: #475569; margin: 8px 0 0; }
+.pcbd-diag { width: 100%; font-family: Menlo, Consolas, monospace; font-size: 12px; background: #f8faf9; border-radius: 10px; }
+.pcbd-w-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; text-align: center; margin-bottom: 8px; }
+.pcbd-w-stats div { background: #f0fdf4; border-radius: 10px; padding: 8px; }
+.pcbd-w-stats b { display: block; font-size: 1.4rem; color: #0a6b0a; } .pcbd-w-stats small { color: #64748b; }
+.pcbd-w-list li { display: flex; gap: 6px; align-items: center; }
+.pcbd-run.is-busy { opacity: .6; pointer-events: none; }
+.pcbd-app .button:not(.button-primary):not(.pcbd-danger) { color: var(--g); border-color: #9fd3a8; background: #fff; border-radius: 10px; }
+.pcbd-app .button:not(.button-primary):not(.pcbd-danger):hover { background: var(--gl); border-color: var(--g); color: var(--g); }
+.pcbd-app .button .dashicons, .pcbd-app .button .dashicons::before { line-height: 1 !important; height: auto; margin: 0 !important; vertical-align: middle; }
+.pcbd-tile b.txt { font-size: 1.45rem; padding-top: 6px; }
+.pcbd-tile b { padding-right: 46px; }
+#pcbd_widget .button-primary { background: #0a6b0a; border-color: #0a6b0a; }
+/* আজকের কার্ড */
+.pcbd-daily-hero { display: grid; grid-template-columns: 1.5fr 1fr; gap: 20px; align-items: center; background: linear-gradient(135deg, #fff, #f0fdf4); border: 1px solid var(--line); border-radius: 18px; padding: 22px 24px; margin-bottom: 16px; }
+@media (max-width: 1000px) { .pcbd-daily-hero { grid-template-columns: 1fr; } }
+.pcbd-daily-hero h2 { font-size: 1.5rem !important; margin: 8px 0 6px; }
+.pcbd-row0 { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0 0; }
+.pcbd-daily-ic { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.pcbd-daily-ic span { aspect-ratio: 1; display: grid; place-items: center; font-size: 28px; background: #fff; border: 1px solid #dcfce7; border-radius: 16px; box-shadow: 0 8px 20px -16px rgba(10,107,10,.8); }
+.pcbd-timeline { display: grid; gap: 0; }
+.pcbd-tl { display: grid; grid-template-columns: 96px 40px 1fr auto 50px; align-items: center; gap: 10px; padding: 10px 4px; border-bottom: 1px solid #f1f5f2; }
+.pcbd-tl:last-child { border-bottom: 0; }
+.pcbd-tl time { font-weight: 700; color: var(--g); }
+.pcbd-tl i { font-style: normal; font-size: 20px; width: 36px; height: 36px; border-radius: 10px; background: #f0fdf4; display: grid; place-items: center; }
+.pcbd-tl b { display: block; } .pcbd-tl small { display: block; font-size: 11px; }
+.pcbd-tl em { font-style: normal; font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 99px; background: #f1f5f9; color: #64748b; white-space: nowrap; }
+.pcbd-tl em.fb { background: #1877f2; color: #fff; } .pcbd-tl em.ok { background: #dcfce7; color: #15803d; } .pcbd-tl em.err { background: #fee2e2; color: #b91c1c; } .pcbd-tl em.wait { background: #fef3c7; color: #92400e; }
+.pcbd-tl.off { opacity: .5; }
+.pcbd-tl a { font-size: 12px; font-weight: 600; }
